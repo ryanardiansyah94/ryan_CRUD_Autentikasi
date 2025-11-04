@@ -1,0 +1,38 @@
+{
+  "users": [
+    {
+      "id": 1762171738236,
+      "name": "Ryan",
+      "email": "ryan@example.com",
+      "password": "$2b$10$npNOU1E9PmD7ZeOIqdmn9.dlHExX0bnzEB2SZ4AOFaaWKJBfsUPhu"
+    },
+    {
+      "id": 1762173757153,
+      "name": "ryan",
+      "email": "ryanardi@gmail.com",
+      "password": "$2b$10$bPjDf7OV4/RDNIp30kcHmeh.uzwcp8yjITvku0rlzhgRE.HxLLEC2"
+    }
+  ],
+  "items": [
+    {
+      "id": 1762174447687,
+      "title": "ryan ",
+      "description": "Staff IT (designer UI/UX)"
+    },
+    {
+      "id": 1762174492938,
+      "title": "raka",
+      "description": "Project Manager"
+    },
+    {
+      "id": 1762174517953,
+      "title": "dimas",
+      "description": "Security"
+    },
+    {
+      "id": 1762174571226,
+      "title": "zahra",
+      "description": "Accounting"
+    }
+  ]
+}
